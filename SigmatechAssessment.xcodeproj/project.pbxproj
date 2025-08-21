@@ -1,0 +1,608 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CEA3AD822E56C27500663F43 /* RxAlamofire in Frameworks */ = {isa = PBXBuildFile; productRef = CEA3AD812E56C27500663F43 /* RxAlamofire */; };
+		CEA3AD852E56C29100663F43 /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = CEA3AD842E56C29100663F43 /* RxSwift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CEA3AD562E56C1C000663F43 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CEA3AD3D2E56C1BE00663F43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CEA3AD442E56C1BE00663F43;
+			remoteInfo = SigmatechAssessment;
+		};
+		CEA3AD602E56C1C000663F43 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CEA3AD3D2E56C1BE00663F43 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CEA3AD442E56C1BE00663F43;
+			remoteInfo = SigmatechAssessment;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CEA3AD452E56C1BE00663F43 /* SigmatechAssessment.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SigmatechAssessment.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEA3AD552E56C1C000663F43 /* SigmatechAssessmentTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SigmatechAssessmentTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEA3AD5F2E56C1C000663F43 /* SigmatechAssessmentUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SigmatechAssessmentUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CEA3AD472E56C1BE00663F43 /* SigmatechAssessment */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SigmatechAssessment;
+			sourceTree = "<group>";
+		};
+		CEA3AD582E56C1C000663F43 /* SigmatechAssessmentTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SigmatechAssessmentTests;
+			sourceTree = "<group>";
+		};
+		CEA3AD622E56C1C000663F43 /* SigmatechAssessmentUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SigmatechAssessmentUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CEA3AD422E56C1BE00663F43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEA3AD852E56C29100663F43 /* RxSwift in Frameworks */,
+				CEA3AD822E56C27500663F43 /* RxAlamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEA3AD522E56C1C000663F43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEA3AD5C2E56C1C000663F43 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CEA3AD3C2E56C1BE00663F43 = {
+			isa = PBXGroup;
+			children = (
+				CEA3AD472E56C1BE00663F43 /* SigmatechAssessment */,
+				CEA3AD582E56C1C000663F43 /* SigmatechAssessmentTests */,
+				CEA3AD622E56C1C000663F43 /* SigmatechAssessmentUITests */,
+				CEA3AD462E56C1BE00663F43 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CEA3AD462E56C1BE00663F43 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CEA3AD452E56C1BE00663F43 /* SigmatechAssessment.app */,
+				CEA3AD552E56C1C000663F43 /* SigmatechAssessmentTests.xctest */,
+				CEA3AD5F2E56C1C000663F43 /* SigmatechAssessmentUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CEA3AD442E56C1BE00663F43 /* SigmatechAssessment */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEA3AD692E56C1C000663F43 /* Build configuration list for PBXNativeTarget "SigmatechAssessment" */;
+			buildPhases = (
+				CEA3AD412E56C1BE00663F43 /* Sources */,
+				CEA3AD422E56C1BE00663F43 /* Frameworks */,
+				CEA3AD432E56C1BE00663F43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CEA3AD472E56C1BE00663F43 /* SigmatechAssessment */,
+			);
+			name = SigmatechAssessment;
+			packageProductDependencies = (
+				CEA3AD812E56C27500663F43 /* RxAlamofire */,
+				CEA3AD842E56C29100663F43 /* RxSwift */,
+			);
+			productName = SigmatechAssessment;
+			productReference = CEA3AD452E56C1BE00663F43 /* SigmatechAssessment.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CEA3AD542E56C1C000663F43 /* SigmatechAssessmentTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEA3AD6C2E56C1C000663F43 /* Build configuration list for PBXNativeTarget "SigmatechAssessmentTests" */;
+			buildPhases = (
+				CEA3AD512E56C1C000663F43 /* Sources */,
+				CEA3AD522E56C1C000663F43 /* Frameworks */,
+				CEA3AD532E56C1C000663F43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CEA3AD572E56C1C000663F43 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CEA3AD582E56C1C000663F43 /* SigmatechAssessmentTests */,
+			);
+			name = SigmatechAssessmentTests;
+			packageProductDependencies = (
+			);
+			productName = SigmatechAssessmentTests;
+			productReference = CEA3AD552E56C1C000663F43 /* SigmatechAssessmentTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CEA3AD5E2E56C1C000663F43 /* SigmatechAssessmentUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CEA3AD6F2E56C1C000663F43 /* Build configuration list for PBXNativeTarget "SigmatechAssessmentUITests" */;
+			buildPhases = (
+				CEA3AD5B2E56C1C000663F43 /* Sources */,
+				CEA3AD5C2E56C1C000663F43 /* Frameworks */,
+				CEA3AD5D2E56C1C000663F43 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CEA3AD612E56C1C000663F43 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CEA3AD622E56C1C000663F43 /* SigmatechAssessmentUITests */,
+			);
+			name = SigmatechAssessmentUITests;
+			packageProductDependencies = (
+			);
+			productName = SigmatechAssessmentUITests;
+			productReference = CEA3AD5F2E56C1C000663F43 /* SigmatechAssessmentUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CEA3AD3D2E56C1BE00663F43 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					CEA3AD442E56C1BE00663F43 = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					CEA3AD542E56C1C000663F43 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = CEA3AD442E56C1BE00663F43;
+					};
+					CEA3AD5E2E56C1C000663F43 = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = CEA3AD442E56C1BE00663F43;
+					};
+				};
+			};
+			buildConfigurationList = CEA3AD402E56C1BE00663F43 /* Build configuration list for PBXProject "SigmatechAssessment" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CEA3AD3C2E56C1BE00663F43;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				CEA3AD802E56C27500663F43 /* XCRemoteSwiftPackageReference "RxAlamofire" */,
+				CEA3AD832E56C29000663F43 /* XCRemoteSwiftPackageReference "RxSwift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CEA3AD462E56C1BE00663F43 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CEA3AD442E56C1BE00663F43 /* SigmatechAssessment */,
+				CEA3AD542E56C1C000663F43 /* SigmatechAssessmentTests */,
+				CEA3AD5E2E56C1C000663F43 /* SigmatechAssessmentUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CEA3AD432E56C1BE00663F43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEA3AD532E56C1C000663F43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEA3AD5D2E56C1C000663F43 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CEA3AD412E56C1BE00663F43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEA3AD512E56C1C000663F43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CEA3AD5B2E56C1C000663F43 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CEA3AD572E56C1C000663F43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CEA3AD442E56C1BE00663F43 /* SigmatechAssessment */;
+			targetProxy = CEA3AD562E56C1C000663F43 /* PBXContainerItemProxy */;
+		};
+		CEA3AD612E56C1C000663F43 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CEA3AD442E56C1BE00663F43 /* SigmatechAssessment */;
+			targetProxy = CEA3AD602E56C1C000663F43 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CEA3AD672E56C1C000663F43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CEA3AD682E56C1C000663F43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CEA3AD6A2E56C1C000663F43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"SigmatechAssessment/Preview Content\"";
+				DEVELOPMENT_TEAM = 88V4H285DN;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = syn.sample.SigmatechAssessment;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CEA3AD6B2E56C1C000663F43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"SigmatechAssessment/Preview Content\"";
+				DEVELOPMENT_TEAM = 88V4H285DN;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = syn.sample.SigmatechAssessment;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CEA3AD6D2E56C1C000663F43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88V4H285DN;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = syn.sample.SigmatechAssessmentTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SigmatechAssessment.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SigmatechAssessment";
+			};
+			name = Debug;
+		};
+		CEA3AD6E2E56C1C000663F43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88V4H285DN;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = syn.sample.SigmatechAssessmentTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SigmatechAssessment.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SigmatechAssessment";
+			};
+			name = Release;
+		};
+		CEA3AD702E56C1C000663F43 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88V4H285DN;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = syn.sample.SigmatechAssessmentUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SigmatechAssessment;
+			};
+			name = Debug;
+		};
+		CEA3AD712E56C1C000663F43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88V4H285DN;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = syn.sample.SigmatechAssessmentUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SigmatechAssessment;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CEA3AD402E56C1BE00663F43 /* Build configuration list for PBXProject "SigmatechAssessment" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEA3AD672E56C1C000663F43 /* Debug */,
+				CEA3AD682E56C1C000663F43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CEA3AD692E56C1C000663F43 /* Build configuration list for PBXNativeTarget "SigmatechAssessment" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEA3AD6A2E56C1C000663F43 /* Debug */,
+				CEA3AD6B2E56C1C000663F43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CEA3AD6C2E56C1C000663F43 /* Build configuration list for PBXNativeTarget "SigmatechAssessmentTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEA3AD6D2E56C1C000663F43 /* Debug */,
+				CEA3AD6E2E56C1C000663F43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CEA3AD6F2E56C1C000663F43 /* Build configuration list for PBXNativeTarget "SigmatechAssessmentUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEA3AD702E56C1C000663F43 /* Debug */,
+				CEA3AD712E56C1C000663F43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		CEA3AD802E56C27500663F43 /* XCRemoteSwiftPackageReference "RxAlamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RxSwiftCommunity/RxAlamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.2.0;
+			};
+		};
+		CEA3AD832E56C29000663F43 /* XCRemoteSwiftPackageReference "RxSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ReactiveX/RxSwift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		CEA3AD812E56C27500663F43 /* RxAlamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CEA3AD802E56C27500663F43 /* XCRemoteSwiftPackageReference "RxAlamofire" */;
+			productName = RxAlamofire;
+		};
+		CEA3AD842E56C29100663F43 /* RxSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CEA3AD832E56C29000663F43 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CEA3AD3D2E56C1BE00663F43 /* Project object */;
+}
